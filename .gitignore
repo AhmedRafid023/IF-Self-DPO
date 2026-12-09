@@ -1,0 +1,10 @@
+# Data, models and outputs created by the scripts (not part of the code)
+data/
+assets/
+influence/*/
+outputs/
+eval_images/
+eval_scores/
+__pycache__/
+*.pyc
+.DS_Store

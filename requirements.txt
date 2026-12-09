@@ -1,0 +1,25 @@
+# Environment used for all results (Python 3.10, CUDA 12.1). Install torch first:
+#   pip install torch==2.2.2 torchvision==0.17.2 --index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2
+torchvision==0.17.2
+xformers==0.0.25.post1
+diffusers==0.20.0
+transformers==4.30.2
+accelerate==0.20.2
+huggingface-hub==0.23.5
+datasets==2.19.2
+safetensors
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==16.1.0
+pillow
+tqdm
+tensorboard==2.14.0
+ftfy==6.3.1
+Jinja2
+# scorers
+hpsv2==1.2.0
+image-reward==1.5
+open-clip-torch==2.20.0
+timm==0.6.13
+fairscale==0.4.13
